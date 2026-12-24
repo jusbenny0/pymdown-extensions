@@ -48,6 +48,7 @@ icon: lucide/scroll-text
 -   **FIX**: Highlight: Apply `line_spans`, `line_anchors`, and `anchor_linenums` to indented code blocks, not just fenced
     code blocks.
 -   **FIX**: Highlight: Fix issue where text directly following an indented code block in a tight list could be lost.
+-   **FIX**: Quotes: Preserve a leading `>` in custom callout titles.
 
 ## 14.0.1
 
