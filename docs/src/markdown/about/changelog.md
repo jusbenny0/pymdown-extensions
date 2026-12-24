@@ -55,6 +55,7 @@ icon: lucide/scroll-text
     did not end.
 -   **FIX**: Blocks: Fix issue where content could lose indentation when in a block that creates a list or list item, such
     as `/// html | ul`, or in multiple levels of lists. In some cases, this could also cause an infinite loop.
+-   **FIX**: Quotes: Preserve a leading `>` in custom callout titles.
 
 ## 14.0.1
 
